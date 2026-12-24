@@ -1,3 +1,2 @@
 User-agent: *
 Allow: /
-Sitemap: https://warlordsandhistory.github.io/sitemap.xml
